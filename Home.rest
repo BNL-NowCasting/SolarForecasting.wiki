@@ -40,7 +40,7 @@ as user nowcast.
    sudo -u nowcast mkdir -p ~nowcast/code
    sudo chmod g+ws ~nowcast/code
    cd ~nowcast/code
-   git clone https://github.com/hdtown/solar_nowcasting
+   git clone https://github.com/BNL-NowCasting/SolarForecasting
    # or if git already setup, to get latest updates
    git pull
 
@@ -49,11 +49,11 @@ Configuration
 
 ::
    cd ~nowcast/run
-   cp ~nowcast/code/solar_nowcasting/downloader/image_downloader.conf.dist image_downloader_{SITE-CODE}.conf
+   cp ~nowcast/code/SolarForecasting/downloader/image_downloader.conf.dist image_downloader_{SITE-CODE}.conf
 
 Edit conf file to update directory paths.
 Make sure destination directories (cachepath, latest, imagepath, and
-logpath, etc., see :doc:DataTree)
+logpath, etc., see :doc:`DataTree`)
 in conf file are writable by user nowcast.
 
 Processing Pipeline
