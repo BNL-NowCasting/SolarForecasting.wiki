@@ -1,0 +1,10 @@
+`~nowcast/data` Directory Structure
+===================================
+
+  SITE: Site code(alb = Albany; bnl = BNL)
+    images
+      camera_id (e.g. HD1A)
+        YYYYMMDD (archived raw .jpg images)
+    cache
+      camera_id (e.g. HD1A): current days images
+    latest (most recent image for each camera)
